@@ -1,11 +1,10 @@
-import React from 'react';
-
+import React from "react";
+import AppNavbar from "./components/AppNavbar";
 function App() {
   return (
-    <div>
-      <h1 className='bg-amber-400'>Hello React</h1>
+    <div className="container mx-auto">
+      <AppNavbar />
     </div>
   );
 }
-
 export default App;
